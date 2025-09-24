@@ -1,0 +1,3 @@
+Squirtle,30,110
+Psyduck,32,105
+Poliwag,28,100

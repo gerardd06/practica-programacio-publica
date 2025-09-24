@@ -1,0 +1,5 @@
+Llistat rondes_20250922_165600:
+0 - Ronda 1: jugador jugadorAigua ataca amb Psyduck es defensa el jugador jugadorFoc amb Ponyta, guanya jugadorAigua
+1 - Ronda 2: jugador jugadorFoc ataca amb Charmander es defensa el jugador jugadorAigua amb Squirtle, guanya jugadorFoc
+2 - Ronda 3: jugador jugadorAigua ataca amb Poliwag es defensa el jugador jugadorFoc amb Vulpix, guanya jugadorFoc
+3 - Ronda 4: jugador jugadorFoc ataca amb Charmander es defensa el jugador jugadorAigua amb Psyduck, guanya jugadorFoc

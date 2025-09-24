@@ -1,0 +1,3 @@
+Charmander,40,100
+Vulpix,35,90
+Ponyta,45,95
