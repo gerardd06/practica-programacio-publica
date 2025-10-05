@@ -52,7 +52,14 @@ public class Carta {
         // TODO: Sobreescriure el mètode equals per evitar cartes repetides al llistat
         // cal comparar el nom de dues cartes
         // aquest mètode s'invocarà de forma automàtica des del contains
-        return true;
+        // control de nul·litat
+        if (obj == null) return false;
+
+        // control de tipus
+        if (!(obj instanceof Carta)) return false;
+
+        //comparació pel nom
+        return this.nom.equals(((Carta) obj).nom);
     }
 
     @Override
